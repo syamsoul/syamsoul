@@ -35,14 +35,3 @@
 - Exploring AI technology
 
 ---
-
-## 📈 GitHub Stats
-
-<!-- [![My GitHub Stats](https://github-readme-stats.vercel.app/api?username=syamsoul&show_icons=true&theme=radical&include_all_commits=true)](https://github.com/syamsoul) -->
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=syamsoul&layout=compact&theme=radical&hide=html,css)](https://github.com/syamsoul)
-
----
-
-## 📫 Let's Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/syamsoul-azrien)
