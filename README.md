@@ -1,37 +1,37 @@
-**Full-Stack Developer** | **AI Integration Specialist** | **Web3 Enthusiast**  
-*Building intelligent web solutions for over 10 years*
+## Full-Stack Developer · AI Integration · Web3
 
----
+I've been building web applications for over 10 years, from the application code to the cloud infrastructure it runs on.
 
-## 🛠️ Technical Expertise
+- **Full-stack development:** web applications with Laravel, Vue.js and Next.js, backed by MySQL
+- **Cloud & container orchestration:** scalable deployments on Google Cloud with Docker Swarm and Kubernetes (GKE)
+- **AI integration:** AI-powered features for web applications, built on Vertex AI and other LLM APIs
+- **AI-assisted development:** AI coding assistants are part of my daily workflow, helping me deliver faster
+- **Web3:** wallet connections, smart-contract interactions and MetaMask payments
 
-### 💻 Core Technologies
-![PHP](https://img.shields.io/badge/PHP-10%2B%20years-777BB4?logo=php&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-10%2B%20years-F7DF1E?logo=javascript&logoColor=black)
-![CSS](https://img.shields.io/badge/CSS-10%2B%20years-1572B6?logo=css3&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-9%2B%20years-4479A1?logo=mysql&logoColor=white)
+I also maintain a few open-source packages for Laravel and JavaScript.
 
-### ⚙️ Frameworks & Libraries
-![Laravel](https://img.shields.io/badge/Laravel-8%2B%20years-FF2D20?logo=laravel&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-6%2B%20years-4FC08D?logo=vuedotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-5%2B%20years-06B6D4?logo=tailwindcss&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-2%20years-000000?logo=nextdotjs&logoColor=white)
+### Tech stack
 
-### ☁️ Cloud & Infrastructure
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-6%2B%20years-4285F4?logo=googlecloud&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-3%2B%20years-2496ED?logo=docker&logoColor=white)
-![Docker Swarm](https://img.shields.io/badge/Docker_Swarm-2%2B%20years-2496ED?logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-GKE-326CE5?logo=kubernetes&logoColor=white)
+| Area | Stack |
+| :-- | :-- |
+| **Backend** | ![PHP, 10+ years][php] ![Laravel, 8+ years][laravel] ![MySQL, 9+ years][mysql] |
+| **Frontend** | ![JavaScript, 10+ years][javascript] ![CSS, 10+ years][css] ![Vue.js, 6+ years][vue] ![Next.js, 2+ years][nextjs] ![Tailwind CSS, 5+ years][tailwind] |
+| **Cloud & DevOps** | ![Google Cloud, 6+ years][gcp] ![Docker, 3+ years][docker] ![Docker Swarm, 2+ years][swarm] ![Kubernetes (GKE)][k8s] |
+| **AI & Web3** | ![Vertex AI, 2+ years][vertex] ![Web3, 5+ years][web3] |
 
-### 🌐 Emerging Technologies
-![Web3](https://img.shields.io/badge/Web3-5%2B%20years-F16822?logo=web3dotjs&logoColor=white)
-![Vertex AI](https://img.shields.io/badge/Vertex_AI-2%2B%20years-4285F4?logo=googlecloud&logoColor=white)
+<!-- Tech stack badges: update years of experience below ("%2B" renders as "+"). -->
 
----
-
-## 🚀 Current Focus
-
-- Exploring/experimenting in building scalable container orchestration
-- Exploring AI technology
-
----
+[php]: https://img.shields.io/badge/PHP-10%2B_years-555?style=flat-square&logo=php&logoColor=white&labelColor=777BB4
+[laravel]: https://img.shields.io/badge/Laravel-8%2B_years-555?style=flat-square&logo=laravel&logoColor=white&labelColor=FF2D20
+[mysql]: https://img.shields.io/badge/MySQL-9%2B_years-555?style=flat-square&logo=mysql&logoColor=white&labelColor=4479A1
+[javascript]: https://img.shields.io/badge/JavaScript-10%2B_years-555?style=flat-square&logo=javascript&logoColor=black&labelColor=F7DF1E
+[css]: https://img.shields.io/badge/CSS-10%2B_years-555?style=flat-square&logo=css&logoColor=white&labelColor=1572B6
+[vue]: https://img.shields.io/badge/Vue.js-6%2B_years-555?style=flat-square&logo=vuedotjs&logoColor=white&labelColor=4FC08D
+[nextjs]: https://img.shields.io/badge/Next.js-2%2B_years-555?style=flat-square&logo=nextdotjs&logoColor=white&labelColor=000000
+[tailwind]: https://img.shields.io/badge/Tailwind_CSS-5%2B_years-555?style=flat-square&logo=tailwindcss&logoColor=white&labelColor=06B6D4
+[gcp]: https://img.shields.io/badge/Google_Cloud-6%2B_years-555?style=flat-square&logo=googlecloud&logoColor=white&labelColor=4285F4
+[docker]: https://img.shields.io/badge/Docker-3%2B_years-555?style=flat-square&logo=docker&logoColor=white&labelColor=2496ED
+[swarm]: https://img.shields.io/badge/Docker_Swarm-2%2B_years-555?style=flat-square&logo=docker&logoColor=white&labelColor=2496ED
+[k8s]: https://img.shields.io/badge/Kubernetes-GKE-555?style=flat-square&logo=kubernetes&logoColor=white&labelColor=326CE5
+[vertex]: https://img.shields.io/badge/Vertex_AI-2%2B_years-555?style=flat-square&logo=googlecloud&logoColor=white&labelColor=4285F4
+[web3]: https://img.shields.io/badge/Web3-5%2B_years-555?style=flat-square&logo=ethereum&logoColor=white&labelColor=3C3C3D
