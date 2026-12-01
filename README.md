@@ -17,7 +17,9 @@ I also maintain a few open-source packages for Laravel and JavaScript.
 | **Backend** | ![PHP, 10+ years][php] ![Laravel, 8+ years][laravel] ![MySQL, 9+ years][mysql] |
 | **Frontend** | ![JavaScript, 10+ years][javascript] ![CSS, 10+ years][css] ![Vue.js, 6+ years][vue] ![Next.js, 2+ years][nextjs] ![Tailwind CSS, 5+ years][tailwind] |
 | **Cloud & DevOps** | ![Google Cloud, 6+ years][gcp] ![Docker, 3+ years][docker] ![Docker Swarm, 2+ years][swarm] ![Kubernetes (GKE)][k8s] |
-| **AI & Web3** | ![Vertex AI, 2+ years][vertex] ![Web3, 5+ years][web3] |
+| **AI** | ![Vertex AI, 2+ years][vertex] ![Gemini API][gemini-api] ![Claude API][claude-api] |
+| **AI Tools** | ![Claude][claude] ![Codex][codex] ![Antigravity][antigravity] ![Cursor][cursor] |
+| **Blockchain** | ![Web3, 5+ years][web3] |
 
 <!-- Tech stack badges: update years of experience below ("%2B" renders as "+"). -->
 
@@ -34,4 +36,10 @@ I also maintain a few open-source packages for Laravel and JavaScript.
 [swarm]: https://img.shields.io/badge/Docker_Swarm-2%2B_years-555?style=flat-square&logo=docker&logoColor=white&labelColor=2496ED
 [k8s]: https://img.shields.io/badge/Kubernetes-GKE-555?style=flat-square&logo=kubernetes&logoColor=white&labelColor=326CE5
 [vertex]: https://img.shields.io/badge/Vertex_AI-2%2B_years-555?style=flat-square&logo=googlecloud&logoColor=white&labelColor=4285F4
+[gemini-api]: https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white
+[claude-api]: https://img.shields.io/badge/Claude_API-191919?style=flat-square&logo=anthropic&logoColor=white
+[claude]: https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white
+[codex]: https://img.shields.io/badge/Codex-000000?style=flat-square
+[antigravity]: https://img.shields.io/badge/Antigravity-4285F4?style=flat-square
+[cursor]: https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white
 [web3]: https://img.shields.io/badge/Web3-5%2B_years-555?style=flat-square&logo=ethereum&logoColor=white&labelColor=3C3C3D
